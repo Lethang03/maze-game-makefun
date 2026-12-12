@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lanterndeep — a timed maze descent</title>
+<meta name="description" content="Lanterndeep: carry your lantern through five sunken mazes, gather the sun-keys, dodge the wardens, and reach the glowing exit. The map fills in as you explore; every run is timed and counted.">
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<main id="stage">
+  <canvas id="game" width="1280" height="720" tabindex="0"
+    aria-label="Lanterndeep maze game. Move with WASD or arrow keys, or click a corridor to walk there. Find the sun-keys, then reach the glowing exit."></canvas>
+  <p id="status" role="status" aria-live="polite"></p>
+</main>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>

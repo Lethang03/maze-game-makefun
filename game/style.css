@@ -1,0 +1,30 @@
+/* Lanterndeep page shell: one centred 1280x720 canvas, letterboxed on any desktop window. */
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; background: #07090f; overflow: hidden; }
+body {
+  font-family: Georgia, "Times New Roman", serif;
+  background:
+    radial-gradient(1100px 620px at 50% 38%, #16202e 0%, #0a0e16 55%, #05070c 100%);
+}
+#stage {
+  height: 100%;
+  display: grid;
+  place-items: center;
+  padding: 12px;
+}
+#game {
+  width: min(1280px, 100%, calc((100vh - 24px) * 16 / 9));
+  aspect-ratio: 16 / 9;
+  display: block;
+  border-radius: 14px;
+  box-shadow: 0 24px 80px rgba(0, 0, 0, 0.75), 0 0 0 1px rgba(255, 196, 110, 0.16), 0 0 90px rgba(255, 166, 66, 0.08);
+  outline: none;
+  cursor: crosshair;
+  touch-action: none;
+}
+#game:focus-visible { box-shadow: 0 24px 80px rgba(0, 0, 0, 0.75), 0 0 0 2px rgba(255, 196, 110, 0.65); }
+/* Read aloud by screen readers, never shown: the run status line. */
+#status {
+  position: absolute; width: 1px; height: 1px; overflow: hidden;
+  clip-path: inset(50%); white-space: nowrap;
+}
